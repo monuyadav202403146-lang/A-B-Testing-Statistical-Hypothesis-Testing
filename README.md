@@ -225,7 +225,7 @@ Main activities:
 ## Live Dashboard
 👉 [Interactive dashboard kholein](https://monuyadav202403146-lang.github.io/ab-testing-dashboard/)
 
-[![A/B Test Dashboard](dashboard_all_pages.gif)](https://monuyadav202403146-lang.github.io/ab-testing-dashboard/)
+
 ## Power BI Dashboard
 
 The Power BI dashboard provides an interactive view of the A/B Testing analysis. It helps compare the performance of the existing website design (Control) and the new website design (Variant).
