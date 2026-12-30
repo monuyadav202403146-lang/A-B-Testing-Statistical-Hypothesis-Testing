@@ -223,7 +223,7 @@ Main activities:
 - Matplotlib
 
 ## Live Dashboard
-👉 [Interactive dashboard kholein](https://monuyadav202403146-lang.github.io/ab-testing-dashboard/)
+👉 [Interactive dashboard kholein](https://monuyadav202403146-lang.github.io/A-B-Testing-Statistical-Hypothesis-Testing/)
 
 
 ## Power BI Dashboard
