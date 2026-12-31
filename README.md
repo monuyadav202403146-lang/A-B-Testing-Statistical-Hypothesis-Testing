@@ -222,8 +222,6 @@ Main activities:
 - SciPy
 - Matplotlib
 
-## Live Dashboard
-👉 [Interactive dashboard kholein](https://monuyadav202403146-lang.github.io/A-B-Testing-Statistical-Hypothesis-Testing/)
 
 
 ## Power BI Dashboard
